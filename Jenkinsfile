@@ -9,7 +9,7 @@ pipeline {
     }
 
     // ============================================================
-    // OPTIONS : conserve les builds, timeout
+    // OPTIONS : Conserve les builds, timeout
     // ============================================================
     options {
         buildDiscarder(logRotator(numToKeepStr: '10'))
